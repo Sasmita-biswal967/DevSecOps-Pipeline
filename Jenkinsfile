@@ -3,7 +3,7 @@ pipeline {
     agent any
 
     environment {
-        DOCKERHUB_REPO = 'YOUR_DOCKERHUB_USERNAME/flask-trivy-demo'
+        DOCKERHUB_REPO = 'sasmita205/flask-trivy-demo'
         IMAGE_TAG = "build-${BUILD_NUMBER}"
         IMAGE_NAME = "${DOCKERHUB_REPO}:${IMAGE_TAG}"
         TRIVY_IMAGE = 'aquasec/trivy:latest'
@@ -15,7 +15,7 @@ pipeline {
         stage('Git Checkout') {
             steps {
                 git branch: 'main',
-                    url: 'https://github.com/YOUR_GITHUB_USERNAME/trivy-jenkins-demo.git'
+                    url: 'https://github.com/Sasmita-biswal967/DevSecOps-Pipeline.git'
             }
         }
 
